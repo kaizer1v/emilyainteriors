@@ -237,8 +237,8 @@
   <!-- Meet Emily Section -->
   <section id="meet-emily" class="py-24 md:py-32 bg-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-        <div class="order-2 lg:order-1">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div class="order-2 lg:order-1 self-center">
           <p class="text-sm uppercase tracking-widest text-sage mb-4">About The Designer</p>
           <h2 class="font-serif text-4xl md:text-5xl font-light mb-6">Meet Emily</h2>
           <div class="w-24 h-px bg-charcoal mb-8"></div>
@@ -268,25 +268,45 @@
             <p>
               The goal of every project is simple: classic interiors, beautifully lived in—timeless spaces designed for real life.
             </p>
+
+            <p>In the fall of 2026, my husband, Paul, joined Emily Anderson Interiors as our Design & Operations Coordinator, making this small business a true family endeavor. Paul works behind the scenes assisting with technical drawings, project coordination, and the many details that bring our designs to life. Together, we share a commitment to providing a thoughtful, personalized experience for our clients and creating timeless spaces that are beautifully lived in.</p>
           </div>
 
-          <div class="mt-10 flex items-center gap-6">
-            <img src="assets/EmilyAndersonE(48of146).jpg" alt="Emily Signature"
-              class="w-24 h-24 rounded-full object-cover grayscale">
-            <div>
-              <p class="font-serif text-2xl italic text-charcoal">Emily Anderson</p>
-              <p class="text-sm uppercase tracking-widest text-warm-gray">Award-Winning Interior Designer</p>
+          <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div class="flex items-center gap-5">
+              <img src="assets/EmilyAndersonE(48of146).jpg" alt="Emily Signature"
+                class="w-24 h-24 shrink-0 rounded-full object-cover grayscale">
+              <div>
+                <p class="font-serif text-2xl italic text-charcoal">Emily Anderson</p>
+                <p class="text-sm uppercase tracking-widest text-warm-gray">Award-Winning Interior Designer</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-5">
+              <img src="assets/emily-and-paul.jpg" alt="Paul Signature"
+                class="w-24 h-24 shrink-0 rounded-full object-cover grayscale">
+              <div>
+                <p class="font-serif text-2xl italic text-charcoal">Paul Anderson</p>
+                <p class="text-sm uppercase tracking-widest text-warm-gray">Design & Operations Coordinator</p>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="order-1 lg:order-2 relative">
-          <div class="aspect-[3/4] overflow-hidden">
-            <img src="assets/EmilyAndersonE(2of146).jpg" alt="Emily Portrait"
-              class="w-full h-full object-cover hover-lift">
+        <!-- Images fill exactly the height of the text column on desktop -->
+        <div class="order-1 lg:order-2 flex flex-col gap-12">
+          <div class="relative aspect-[3/4] lg:aspect-auto lg:flex-[3] lg:min-h-0">
+            <div class="h-full overflow-hidden">
+              <img src="assets/EmilyAndersonE(2of146).jpg" alt="Emily Portrait"
+                class="w-full h-full object-cover hover-lift">
+            </div>
+            <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-lg max-w-sm hidden md:block">
+              <p class="font-serif text-lg italic text-charcoal">"Timeless design isn't about following trends. It's about creating a home that feels right for you, year after year." — Emily Anderson</p>
+            </div>
           </div>
-          <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-lg max-w-sm hidden md:block">
-            <p class="font-serif text-lg italic text-charcoal">"Timeless design isn't about following trends. It's about creating a home that feels right for you, year after year." — Emily Anderson</p>
+
+          <div class="aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:flex-[2] lg:min-h-0 overflow-hidden">
+            <img src="assets/emily-and-paul.jpg" alt="Emily and Paul Anderson" loading="lazy"
+              class="w-full h-full object-cover object-[center_30%] hover-lift">
           </div>
         </div>
       </div>
